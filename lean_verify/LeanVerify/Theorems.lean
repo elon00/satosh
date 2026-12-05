@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms satosh_reentrancy_blocked
+#print axioms satosh_underpaid_rejected
+#print axioms satosh_zero_owner_rejected
+#print axioms satosh_mint_preserves_cap
+#print axioms satosh_mint_conserves_supply_diff
+end LeanVerify
